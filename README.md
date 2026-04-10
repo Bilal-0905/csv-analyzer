@@ -9,3 +9,9 @@ A Python tool that analyzes CSV data and generates charts.
 ## Libraries Used
 - pandas
 - matplotlib
+
+## How to Run
+
+1. Install dependencies: `pip install pandas matplotlib`
+2. Place your CSV file in the project folder
+3. Run: `python main.py`
